@@ -10,7 +10,8 @@
     "isolatedModules": true,
     "noEmit": true,
     "jsx": "react-jsx",
-    
+    "types": ["vite/client"],
+
     // Enhanced strict type-checking options
     "strict": true,
     "noImplicitAny": true,

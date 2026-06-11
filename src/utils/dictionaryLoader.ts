@@ -25,7 +25,7 @@ let cachedLookup: Map<string, DictionaryEntry> | null = null;
 
 export async function loadDictionary(): Promise<DictionaryEntry[]> {
   if (cachedEntries) return cachedEntries;
-  const resp = await fetch('/vocabulary/dictionary/viz-data.json');
+  const resp = await fetch(`${import.meta.env.BASE_URL}vocabulary/dictionary/viz-data.json`);
   const data: DictionaryData = await resp.json();
   cachedEntries = data.chars;
   cachedLookup = new Map(cachedEntries.map((e) => [e.s, e]));

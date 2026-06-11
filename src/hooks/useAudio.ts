@@ -49,7 +49,7 @@ export const useAudio = () => {
     const preloadAudio = async () => {
       for (const character of ZHUYIN_CHARACTERS) {
         try {
-          const audio = new Audio(`/audio/${character}.mp3`);
+          const audio = new Audio(`${import.meta.env.BASE_URL}/audio/${character}.mp3`);
           audio.volume = 0.7;
           audio.preload = 'auto';
           await new Promise((resolve, reject) => {
@@ -81,7 +81,7 @@ export const useAudio = () => {
       }
       let audio = audioCache.current.get(zhuyinCharacter);
       if (!audio) {
-        audio = new Audio(`/audio/${zhuyinCharacter}.mp3`);
+        audio = new Audio(`${import.meta.env.BASE_URL}/audio/${zhuyinCharacter}.mp3`);
         audio.volume = 0.7;
         audioCache.current.set(zhuyinCharacter, audio);
       }

@@ -384,7 +384,7 @@ export function init(canvasEl: HTMLCanvasElement, cbs: RendererCallbacks): void 
   hoveredChar = null;
   dataReady = false;
 
-  fetch('/vocabulary/dictionary/viz-data.json')
+  fetch(`${import.meta.env.BASE_URL}vocabulary/dictionary/viz-data.json`)
     .then((r) => r.json())
     .then((d) => {
       data = d;
