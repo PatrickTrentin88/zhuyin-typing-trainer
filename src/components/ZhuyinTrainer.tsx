@@ -455,7 +455,7 @@ const ZhuyinTrainer: React.FC<ZhuyinTrainerProps> = ({ showTraditional = false, 
         {sidebarOpen ? (
           <div style={sidebarStyle}>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexShrink: 0 }}>
-              <span style={{ fontSize: 16, fontWeight: 600 }}>Zhuyin Trainer</span>
+              <span style={{ fontSize: 16, fontWeight: 600 }}>Zhuyin Typing Trainer</span>
               <button
                 onClick={() => setSidebarOpen(false)}
                 style={{

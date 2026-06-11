@@ -105,7 +105,7 @@ const WelcomeScreen: React.FC<WelcomeScreenProps> = ({ onModeSelect, showTraditi
             onClick={() => onModeSelect('trainer')}
             className="w-full p-4 bg-indigo-50 rounded-lg hover:bg-indigo-100 transition-colors text-left"
           >
-            <h3 className="font-medium text-indigo-900">Zhuyin Trainer</h3>
+            <h3 className="font-medium text-indigo-900">Zhuyin Typing Trainer</h3>
             <p className="text-indigo-700">Learn Zhuyin typing with basic and intermediate exercises</p>
           </button>
           <button
