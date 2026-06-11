@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, useCallback } from 'react';
-import { init, destroy, updateState, resize, DictChar, RendererCallbacks } from '../utils/dictionaryRenderer';
+import { init, destroy, updateState, resize, DictChar, RendererCallbacks } from '@/utils/dictionaryRenderer';
 import InfoPanel from './InfoPanel';
 
 interface DictionaryProps {

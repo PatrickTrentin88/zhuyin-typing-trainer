@@ -1,7 +1,7 @@
 import { useRef } from 'react';
-import { progressManager } from '../utils/progressManager';
-import { settingsManager } from '../utils/settingsManager';
-import { getDictionaryEntries } from '../utils/dictionaryLoader';
+import { progressManager } from '@/utils/progressManager';
+import { settingsManager } from '@/utils/settingsManager';
+import { getDictionaryEntries } from '@/utils/dictionaryLoader';
 
 type AppMode = 'welcome' | 'trainer' | 'advanced' | 'dictionary';
 

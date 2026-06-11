@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
-import { DictChar } from '../utils/dictionaryRenderer';
-import { progressManager } from '../utils/progressManager';
-import { FocusSetting } from '../types/progress';
+import { DictChar } from '@/utils/dictionaryRenderer';
+import { progressManager } from '@/utils/progressManager';
+import { FocusSetting } from '@/types/progress';
 
 interface InfoPanelProps {
   char: DictChar;

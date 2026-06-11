@@ -1,9 +1,9 @@
 import { useState, useEffect } from 'react';
-import ZhuyinTrainer from './components/ZhuyinTrainer';
-import ErrorBoundary from './components/ErrorBoundary';
-import { progressManager } from './utils/progressManager';
-import { settingsManager } from './utils/settingsManager';
-import { loadDictionary } from './utils/dictionaryLoader';
+import ZhuyinTrainer from '@/components/ZhuyinTrainer';
+import ErrorBoundary from '@/components/ErrorBoundary';
+import { progressManager } from '@/utils/progressManager';
+import { settingsManager } from '@/utils/settingsManager';
+import { loadDictionary } from '@/utils/dictionaryLoader';
 
 function App() {
   const [progressLoaded, setProgressLoaded] = useState(false);

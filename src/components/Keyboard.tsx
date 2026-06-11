@@ -1,8 +1,8 @@
 import React from 'react';
-import { KeyMapping } from '../types';
-import { getKeyMapping, KeyboardLayoutType } from '../data/keyboardLayouts';
-import { progressManager } from '../utils/progressManager';
-import { DisplayMode, getDisplayText } from '../types/displayMode';
+import { KeyMapping } from '@/types';
+import { getKeyMapping, KeyboardLayoutType } from '@/data/keyboardLayouts';
+import { progressManager } from '@/utils/progressManager';
+import { DisplayMode, getDisplayText } from '@/types/displayMode';
 
 interface KeyboardProps {
   activeKeys?: string[];
