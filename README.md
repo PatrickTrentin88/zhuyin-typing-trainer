@@ -2,6 +2,10 @@
 
 A browser-based application for learning Zhuyin (BoPoMoFo) keyboard input using a foreign keyboard layout. Built with React, TypeScript, Vite, and Tailwind CSS.
 
+## 🚀 Live Demo
+
+Try it here: https://patricktrentin88.github.io/zhuyin-typing-trainer/
+
 ## Quick Start
 
 ```bash
